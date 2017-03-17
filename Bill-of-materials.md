@@ -34,7 +34,7 @@ Electronics
 Parts
 * All 3D printed parts (except slidonfastner)
 * 2x Micro servo SG90
-* 1x Heatsink 25*25*10mm
+* 1x Heatsink 25x25x10mm
 * Thermally Conductive Adhesive Tape
 * 1x 20mm Frosted 15 degree led lens
 * 4x 1.4*5mm DIN 7981
