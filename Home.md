@@ -6,5 +6,5 @@ The Micro Movinghead project is a project that combines Arduino coding, PCB, sim
 
 [Movie strobe](https://youtu.be/3PTwC7RGEu8)
 
-On this wiki you can find a [Assembly guide](Assembly), [Bill of materials](Bill of materials) and [future plans](future).
+On this wiki you can find a [Assembly guide](Assembly), [Bill of materials](Bill-of-materials) and [future plans](future).
 
