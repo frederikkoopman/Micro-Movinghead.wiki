@@ -10,7 +10,7 @@ Electronics
 * 1x DIL08 IC socket
 * 1x Neutrik NC3 FAH1
 * 1x Neutrik NC3 MAH
-* 1x DC BARREL JACK 2mm PCB mount
+* 1x DC BARREL JACK 5.5mm PCB mount
 * 1x 0505 DC DC Converter
 * 2x 3x1 pinheader
 * 1x 4x1 pinheader
